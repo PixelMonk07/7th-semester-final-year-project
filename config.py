@@ -1,0 +1,13 @@
+"""Default educational 5G NR-inspired OFDM configuration."""
+
+MU = 1
+SUBCARRIER_SPACING_HZ = 15_000 * (2 ** MU)  # 30 kHz for mu=1
+FFT_SIZE = 1024
+NUM_OFDM_SYMBOLS = 14
+NUM_RB = 24
+SUBCARRIERS_PER_RB = 12
+CP_LENGTH = 72
+MODULATION = "QPSK"
+SNR_DB = 20.0
+NUM_BITS = 100_000
+RANDOM_SEED = 7
