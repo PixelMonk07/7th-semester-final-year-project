@@ -25,7 +25,7 @@ class AdaptiveModulationSelector:
 
     def predict(self, snr_db):
         if not self.trained: self.train()
-        return self.model.predict(np.asarray(snr_db, dtype=float).reshape(-1,1))[0]
+        return str(self.model.predict(np.asarray(snr_db, dtype=float).reshape(-1,1))[0])
 
     def threshold_db(self):
         if not self.trained: self.train()
